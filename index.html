@@ -755,8 +755,10 @@
 
     /* ─── RESPONSIVE ─── */
     @media (max-width: 768px) {
-      nav { padding: 1rem 1.5rem; }
-      .nav-links { display: none; }
+      nav { padding: 0.8rem 1rem; flex-direction: column; gap: 0.6rem; }
+      .nav-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; }
+      .nav-links a { font-size: 0.85rem; }
+      .nav-logo { font-size: 1.4rem; }
       .s1-grid, .s2-grid, .s3-grid { grid-template-columns: 1fr; gap: 3rem; }
       .s2-grid { direction: ltr; }
       .aura-badge { bottom: -1rem; right: -0.5rem; }
